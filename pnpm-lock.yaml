@@ -186,19 +186,19 @@ importers:
   .:
     devDependencies:
       '@types/node':
-        specifier: ^26.6.5
+        specifier: ^26.6.12
         version: 26.6.12
       bumpp:
         specifier: ^12.3.0
         version: 12.3.0
       tsdown:
-        specifier: ^0.23.1
+        specifier: ^0.23.13
         version: 0.23.13(typescript@7.1.2)
       typescript:
         specifier: ^7.0.2
         version: 7.1.2
       vitest:
-        specifier: ^5.0.5
+        specifier: ^5.1.2
         version: 5.1.2(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
 
 packages:
